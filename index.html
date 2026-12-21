@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Davor Silic — Portfolio</title>
+<meta name="description" content="Portfolio di Davor Silic, studente di design. Due versioni: creativa e classica.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Big+Shoulders+Display:wght@900&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Archivo",Arial,sans-serif;background:#fff;color:#0b0b0b;min-height:100svh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+.top{display:flex;justify-content:space-between;align-items:center;padding:24px 32px;font:500 13px/1.4 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.04em}
+.top img{width:18px;height:34px;object-fit:contain;display:inline-block;vertical-align:middle;margin-right:12px}
+.grid{flex:1;display:grid;grid-template-columns:1fr 1fr}
+.v{display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:32px;min-height:60svh;transition:background .3s,color .3s}
+.v p{font:11px/1.4 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:#5c5c5c}
+.v:hover p{color:inherit}
+.c{background:#0b0b0b;color:#fff}
+.c:hover{background:#2a2a2a}
+.c strong{font:900 clamp(72px,12vw,180px)/.84 "Big Shoulders Display",sans-serif;text-transform:uppercase}
+.k{background:#f2f2f2}
+.k:hover{background:#e4e4e4}
+.k strong{font:700 clamp(56px,8.5vw,128px)/.95 "Inter",sans-serif;letter-spacing:-.045em}
+h1{position:absolute;left:-9999px}
+:focus-visible{outline:2px solid currentColor;outline-offset:-6px}
+@media (max-width:699px){.grid{grid-template-columns:1fr}.v{min-height:42svh;padding:24px 20px}.top{padding:20px}}
+</style>
+</head>
+<body>
+<header class="top"><span><img src="img/logo.png" alt="">Davor Silic</span><span>Portfolio — 2026</span></header>
+<main class="grid">
+  <h1>Davor Silic — Portfolio</h1>
+  <a class="v c" href="creativa/index.html"><p>Versione 01 — Brutalista</p><strong>Creativa</strong><p>Entra</p></a>
+  <a class="v k" href="classica/index.html"><p>Versione 02 — Svizzera</p><strong>Classica</strong><p>Entra</p></a>
+</main>
+</body>
+</html>
