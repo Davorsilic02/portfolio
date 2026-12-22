@@ -221,3 +221,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .js .reveal { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Grafite: scheda larga quanto la griglia in home, fondo carta e pulsante del sito nella pagina progetto */
+.card--larga { grid-column: 1 / -1; }
+.card--larga .card__cover { aspect-ratio: 2 / 1; background: #f4f4f2; }
+.cover.is-foglio { background: #f4f4f2; }
+.desc__testo { display: grid; gap: 40px; justify-items: start; width: 755px; max-width: 62%; }
+.desc .desc__testo .bl { width: auto; max-width: none; }
+@media (max-width: 699px) { .card--larga .card__cover { aspect-ratio: 8 / 5; } .desc__testo { width: 100%; max-width: none; gap: 28px; } }

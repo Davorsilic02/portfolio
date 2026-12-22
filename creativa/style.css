@@ -244,3 +244,9 @@ body { animation: fade .35s ease-out both; }
   .js .reveal { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Grafite: schermata intera sul suo stesso fondo carta (home e tavola 07) */
+.tavola__img.is-foglio, .detail__img.is-foglio { background: #f4f4f2; }
+.is-foglio img { object-fit: contain; }
+@media (max-width: 1099px) { .tavola__img.is-foglio img, .detail__img.is-foglio img { object-fit: cover; } }
+.split__body .btn { justify-self: start; }
