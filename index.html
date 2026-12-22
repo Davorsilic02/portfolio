@@ -13,11 +13,12 @@ body{font-family:"Archivo",Arial,sans-serif;background:#fff;color:#0b0b0b;min-he
 a{color:inherit;text-decoration:none}
 .top{display:flex;justify-content:space-between;align-items:center;padding:24px 32px;font:500 13px/1.4 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.04em}
 .top img{width:18px;height:34px;object-fit:contain;display:inline-block;vertical-align:middle;margin-right:12px}
-.grid{flex:1;display:grid;grid-template-columns:1fr 1fr}
-.v{display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:32px;min-height:60svh;transition:background .3s,color .3s}
+.grid{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.v{overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:32px;min-height:60svh;transition:background .3s,color .3s}
 .v p{font:11px/1.4 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:#5c5c5c}
 .v:hover p{color:inherit}
 .c{background:#0b0b0b;color:#fff}
+.c p{color:#a6a6a6}
 .c:hover{background:#2a2a2a}
 .c strong{font:900 clamp(72px,12vw,180px)/.84 "Big Shoulders Display",sans-serif;text-transform:uppercase}
 .k{background:#f2f2f2}
@@ -25,7 +26,7 @@ a{color:inherit;text-decoration:none}
 .k strong{font:700 clamp(56px,8.5vw,128px)/.95 "Inter",sans-serif;letter-spacing:-.045em}
 h1{position:absolute;left:-9999px}
 :focus-visible{outline:2px solid currentColor;outline-offset:-6px}
-@media (max-width:699px){.grid{grid-template-columns:1fr}.v{min-height:42svh;padding:24px 20px}.top{padding:20px}}
+@media (max-width:699px){.grid{grid-template-columns:minmax(0,1fr)}.v{min-height:42svh;padding:24px 20px}.top{padding:20px}}
 </style>
 </head>
 <body>

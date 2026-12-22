@@ -233,6 +233,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .js .reveal { opacity: 0; transform: translateY(40px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
 .js .reveal.is-in { opacity: 1; transform: none; }
 body { animation: fade .35s ease-out both; }
+/* Foto verticale con il soggetto alto (A Brutalist Mind): riquadro mai piu' largo di 1.1 volte l'altezza, cosi' il manifesto si vede intero */
+.tavola__img.is-alto, .detail__img.is-alto { height: 100%; aspect-ratio: 1.1; max-width: 100%; justify-self: end; }
+.tavola--left .tavola__img.is-alto { justify-self: start; }
+.is-alto img { object-position: 50% 57%; }
+@media (max-width: 1099px) { .tavola__img.is-alto, .detail__img.is-alto { width: 100%; height: auto; max-height: none; } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
