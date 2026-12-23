@@ -251,10 +251,15 @@ body { animation: fade .35s ease-out both; }
 @media (max-width: 1099px) { .tavola__img.is-foglio img, .detail__img.is-foglio img { object-fit: cover; } }
 .split__body .btn { justify-self: start; }
 
-/* Manifesto e copertine mostrati interi; MORPHĒ sul colore della copertina, cosi' il riquadro continua il foglio */
+/* Manifesto mostrato intero; copertine MORPHĒ nelle loro proporzioni, senza fondo attorno */
 .is-intero img { object-fit: contain; object-position: 50% 50%; }
-.tavola__img.is-morphe-03, .detail__img.is-morphe-03 { background: #eb9806; }
+.tavola__img.is-copertina, .detail__img.is-copertina { height: 100%; aspect-ratio: 2031 / 2882; max-width: 100%; justify-self: end; background: none; }
+.tavola--left .tavola__img.is-copertina { justify-self: start; }
+@media (max-width: 1099px) { .tavola__img.is-copertina, .detail__img.is-copertina { width: 100%; max-width: 620px; height: auto; max-height: none; } }
 .gallery--copertine img { aspect-ratio: 2031 / 2882; }
 
 /* Motion Fire: video nella tavola 09 */
 .detail__img video { display: block; width: 100%; height: 100%; object-fit: cover; background: #00f; transform: scale(1.01); }
+
+/* A Brutalist Mind: riquadro nel rosso del manifesto */
+.tavola__img.is-manifesto, .detail__img.is-manifesto { background: #d42d35; }
