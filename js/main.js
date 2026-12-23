@@ -130,3 +130,19 @@
     fuga = null; misura(); if (calm) disegna(0); else disegna(1e5);
   });
 })();
+
+// Video dei progetti: parte muto quando si vede e si ferma fuori schermo; fermo per chi chiede meno movimento
+(function () {
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.querySelectorAll("[data-video]").forEach(function (v) {
+    var fermato = false, visibile = false;
+    // Se lo mette in pausa chi guarda, non riparte da solo
+    v.addEventListener("pause", function () { if (visibile) fermato = true; });
+    v.addEventListener("play", function () { fermato = false; });
+    new IntersectionObserver(function (e) {
+      visibile = e[e.length - 1].isIntersecting;
+      if (!visibile) v.pause();
+      else if (!fermato) { var p = v.play(); if (p) p.catch(function () {}); }
+    }, { threshold: .25 }).observe(v);
+  });
+})();

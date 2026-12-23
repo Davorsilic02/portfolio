@@ -229,3 +229,17 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .desc__testo { display: grid; gap: 40px; justify-items: start; width: 755px; max-width: 62%; }
 .desc .desc__testo .bl { width: auto; max-width: none; }
 @media (max-width: 699px) { .card--larga .card__cover { aspect-ratio: 8 / 5; } .desc__testo { width: 100%; max-width: none; gap: 28px; } }
+
+/* Manifesto e copertine mostrati interi; MORPHĒ sul colore della copertina, cosi' il riquadro continua il foglio */
+.card__cover.is-intero img, .list__thumb.is-intero img { object-fit: contain; }
+.is-morphe-01 { background: #d0cfca; }
+.gallery--copertine img { aspect-ratio: 2031 / 2882; }
+
+/* Motion Fire: scheda larga due colonne accanto a MORPHĒ, video nella pagina progetto */
+@media (min-width: 1100px) {
+  .card--doppia { grid-column: span 2; grid-template-rows: 1fr auto; align-content: stretch; }
+  .card--doppia .card__cover { position: relative; aspect-ratio: auto; }
+  .card--doppia .card__cover img { position: absolute; inset: 0; object-position: 50% 46%; }
+}
+.cover.is-video { display: block; width: auto; max-width: 100%; aspect-ratio: 480 / 608; margin: 0 auto; background: #00f; clip-path: inset(3px); }
+@media (max-width: 699px) { .cover.is-video { width: 100%; height: auto; } }
