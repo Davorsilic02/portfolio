@@ -2,8 +2,8 @@
 
 Sito personale in due versioni, tratte dal file Figma "Silic_Davor_ONE":
 
-- `creativa/` — versione brutalista (Big Shoulders Display, Archivo, JetBrains Mono)
-- `classica/` — versione svizzera (Inter, JetBrains Mono)
+- `creativa/` — versione creativa (Big Shoulders Display, Archivo, JetBrains Mono)
+- `classica/` — versione classica (Inter, JetBrains Mono)
 
 La pagina `index.html` fa scegliere la versione. Immagini in `img/` (WebP in più larghezze: `nome-<larghezza>.webp`), video in `video/`, script in `js/main.js`.
 
