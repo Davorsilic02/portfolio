@@ -6,6 +6,8 @@ Sito personale, tratto dal file Figma "Silic_Davor_ONE" (Inter, JetBrains Mono).
 - `classica/`: solo rimandi alle pagine nuove, per non rompere i vecchi link.
 - `creativa/`: sito separato, con pagine e stile propri. Nessun collegamento tra i due siti. Usa anch'esso `img/`, `video/` e `js/main.js`.
 
+Quando cambi `style.css` o `js/main.js`, aumenta il numero `?v=` in tutte le pagine: così chi ha già visitato il sito non resta con lo stile vecchio.
+
 Immagini in `img/` (WebP in più larghezze: `nome-<larghezza>.webp`), video in `video/`, script in `js/main.js`.
 
 Anteprima locale: `python -m http.server 8000` dalla cartella, poi http://localhost:8000.
