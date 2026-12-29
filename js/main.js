@@ -66,7 +66,7 @@
     W = cv.clientWidth; H = cv.clientHeight;
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     g.setTransform(cv.width / W, 0, 0, cv.height / H, 0, 0);
-    var col = window.innerWidth >= 1100 ? 12 : window.innerWidth >= 700 ? 8 : 6;
+    var col = window.innerWidth >= 1200 ? 12 : window.innerWidth >= 768 ? 8 : 6;
     righe = SAGOME[col]; c = W / col; celle = [];
     righe.forEach(function (r, y) {
       for (var x = 0; x < col; x++) if (r[x] === "1") celle.push([x, y]);

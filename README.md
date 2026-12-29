@@ -2,7 +2,7 @@
 
 Sito personale, tratto dal file Figma "Silic_Davor_ONE" (Inter, JetBrains Mono).
 
-- Pagine nella cartella principale: `index.html` (home), `progetti.html`, `progetto-01.html` … `progetto-09.html`, `about.html`, `contatti.html`; stile in `style.css`.
+- Pagine nella cartella principale: `index.html` (home), `progetti.html`, `progetto-01.html` … `progetto-09.html`, `about.html`, `contatti.html`; colonne con la griglia Bootstrap 5.3.8 (`css/bootstrap-grid.css`, da non modificare), stile in `style.css`.
 - `classica/`: solo rimandi alle pagine nuove, per non rompere i vecchi link.
 - `creativa/`: sito separato, con pagine e stile propri. Nessun collegamento tra i due siti. Usa anch'esso `img/`, `video/` e `js/main.js`.
 

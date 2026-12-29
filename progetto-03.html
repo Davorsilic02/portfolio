@@ -7,14 +7,15 @@
 <meta name="description" content="Fiamme fatte di fogli lucidi deformati dal calore di un accendino, poi fotografate.">
 <link rel="icon" href="img/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="img/favicon.svg" sizes="any"><link rel="apple-touch-icon" href="img/icona-apple.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/bootstrap-grid.css">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#contenuto">Vai al contenuto</a>
 <header class="nav" id="top">
-  <div class="nav__in wrap">
-    <a class="nav__brand" href="index.html"><img src="img/logo.png" alt="" width="16" height="30">Davor Silic</a>
+  <div class="nav__in container-fluid wrap">
+    <a class="nav__brand" href="index.html" aria-label="Davor Silic — home"><img src="img/logo.webp" alt="Logo di Davor Silic" width="16" height="30">Davor Silic</a>
     <nav class="nav__links" aria-label="Principale">
       <a class="nav__link" href="progetti.html" aria-current="page">Progetti</a>
       <a class="nav__link" href="about.html">About me</a>
@@ -24,48 +25,50 @@
   </div>
 </header>
 <div class="overlay" id="menu" data-menu aria-hidden="true" role="dialog" aria-label="Menu">
-  <div class="overlay__bar wrap"><span class="lab">Davor Silic</span><button class="lab" type="button" data-menu-close>Chiudi</button></div>
-  <nav class="overlay__links wrap" aria-label="Menu smartphone">
+  <div class="overlay__bar container-fluid wrap"><span class="lab">Davor Silic</span><button class="lab" type="button" data-menu-close>Chiudi</button></div>
+  <nav class="overlay__links container-fluid wrap" aria-label="Menu smartphone">
     <a href="progetti.html"><span class="lab grey">01</span><span class="l">Progetti</span></a>
     <a href="about.html"><span class="lab grey">02</span><span class="l">About me</span></a>
     <a href="contatti.html"><span class="lab grey">03</span><span class="l">Contatti</span></a>
   </nav>
-  <div class="overlay__foot wrap"><a href="mailto:silicdavor2@gmail.com">silicdavor2@gmail.com</a><a class="sm" href="https://www.instagram.com/dsdesign.02/">Instagram — @dsdesign.02</a></div>
+  <div class="overlay__foot container-fluid wrap"><a href="mailto:silicdavor2@gmail.com">silicdavor2@gmail.com</a><a class="sm" href="https://www.instagram.com/dsdesign.02/">Instagram — @dsdesign.02</a></div>
 </div>
 
 <main id="contenuto">
 <article>
-<section class="p-head wrap">
+<section class="p-head container-fluid wrap">
   <a class="p-head__back lab grey" href="progetti.html">Tutti i progetti</a>
   <h1 class="xl anim-rise" style="--d:.1s">Fuoco Plastico</h1>
-  <dl class="meta anim-rise" style="--d:.35s">
-    <div><dt class="sm">Progetto</dt><dd>03 / 09</dd></div>
-    <div><dt class="sm">Ambito</dt><dd>Universitario</dd></div>
-    <div><dt class="sm">Contesto</dt><dd>Manifesto, in coppia</dd></div>
-    <div><dt class="sm">Tecnica</dt><dd>Materiali e fotografia</dd></div>
-  </dl>
+  <div class="meta anim-rise" style="--d:.35s"><dl class="row">
+    <div class="col-6 col-md-3"><dt class="sm">Progetto</dt><dd>03 / 09</dd></div>
+    <div class="col-6 col-md-3"><dt class="sm">Ambito</dt><dd>Universitario</dd></div>
+    <div class="col-6 col-md-3"><dt class="sm">Contesto</dt><dd>Manifesto, in coppia</dd></div>
+    <div class="col-6 col-md-3"><dt class="sm">Tecnica</dt><dd>Materiali e fotografia</dd></div>
+  </dl></div>
 </section>
-<figure class="wrap anim-rise" style="--d:.5s">
+<figure class="container-fluid wrap anim-rise" style="--d:.5s">
   <img class="cover" src="img/fuoco-800.webp" srcset="img/fuoco-800.webp 800w, img/fuoco-1151.webp 1151w" sizes="100vw" width="1151" height="1718" alt="Manifesto con fiamme fatte di fogli lucidi trasparenti deformati dal calore" fetchpriority="high">
   <figcaption class="caption sm">Fig. 01 — Fuoco Plastico</figcaption>
 </figure>
-<section class="desc wrap reveal">
-  <h2 class="lab grey">Il progetto</h2>
-  <p class="bl">Manifesto sul tema del fuoco, realizzato con una compagna di corso. Abbiamo rappresentato le fiamme con fogli lucidi trasparenti, modellati e deformati con il calore di un accendino. La composizione è stata fotografata su un fondo grigio neutro, per far risaltare forme, trasparenze e deformazioni. Il titolo nasce dal materiale principale: la plastica.</p>
+<section class="desc container-fluid wrap reveal">
+  <div class="row justify-content-between">
+  <h2 class="lab grey col-12 col-md-4">Il progetto</h2>
+  <div class="col-12 col-md-8 col-xl-7"><p class="bl">Manifesto sul tema del fuoco, realizzato con una compagna di corso. Abbiamo rappresentato le fiamme con fogli lucidi trasparenti, modellati e deformati con il calore di un accendino. La composizione è stata fotografata su un fondo grigio neutro, per far risaltare forme, trasparenze e deformazioni. Il titolo nasce dal materiale principale: la plastica.</p></div>
+  </div>
 </section>
 
 </article>
 <a class="next" href="progetto-04.html"><span class="lab grey">Progetto successivo — 04</span><span class="l">Poltrona LC2</span></a>
 </main>
 <footer class="footer">
-  <div class="wrap">
-    <div class="footer__top">
-      <p class="l">Parliamo.</p>
-      <div class="footer__contact"><a class="footer__mail" href="mailto:silicdavor2@gmail.com">silicdavor2@gmail.com</a><a class="sm" href="https://www.instagram.com/dsdesign.02/">Instagram — @dsdesign.02</a></div>
+  <div class="container-fluid wrap">
+    <div class="footer__top row justify-content-between">
+      <div class="col-12 col-md"><p class="l">Parliamo.</p></div>
+      <div class="col-12 col-md-auto"><div class="footer__contact"><a class="footer__mail" href="mailto:silicdavor2@gmail.com">silicdavor2@gmail.com</a><a class="sm" href="https://www.instagram.com/dsdesign.02/">Instagram — @dsdesign.02</a></div></div>
     </div>
-    <div class="footer__cols lab">
-      <div><p class="sm">Social</p><a href="https://www.instagram.com/dsdesign.02/">Instagram</a><a href="mailto:silicdavor2@gmail.com">Email</a></div>
-      <div><p class="sm">Info</p><a href="about.html">About me</a><a href="#top">Torna su</a></div>
+    <div class="footer__cols row lab">
+      <div class="col-6 col-md-3 col-xl-2"><p class="sm">Social</p><a href="https://www.instagram.com/dsdesign.02/">Instagram</a><a href="mailto:silicdavor2@gmail.com">Email</a></div>
+      <div class="col-6 col-md-3 col-xl-2"><p class="sm">Info</p><a href="about.html">About me</a><a href="#top">Torna su</a></div>
     </div>
     <div class="footer__bottom sm"><span>© 2026 Davor Silic</span><span>In the mind of a Balkan designer</span></div>
   </div>
