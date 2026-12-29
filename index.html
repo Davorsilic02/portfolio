@@ -3,38 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Davor Silic — Portfolio</title>
-<meta name="description" content="Portfolio di Davor Silic, studente di design. Due versioni: creativa e classica.">
+<title>Davor Silic — In the mind of a Balkan designer</title>
+<meta name="description" content="Portfolio di Davor Silic, studente di design: manifesti, tipografia e modellazione 3D.">
 <link rel="icon" href="img/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="img/favicon.svg" sizes="any"><link rel="apple-touch-icon" href="img/icona-apple.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Big+Shoulders+Display:wght@900&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;700&display=swap">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Archivo",Arial,sans-serif;background:#fff;color:#0b0b0b;min-height:100svh;display:flex;flex-direction:column}
-a{color:inherit;text-decoration:none}
-.top{display:flex;justify-content:space-between;align-items:center;padding:24px 32px;font:500 13px/1.4 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.04em}
-.top img{width:18px;height:34px;object-fit:contain;display:inline-block;vertical-align:middle;margin-right:12px}
-.grid{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-.v{overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:32px;min-height:60svh;transition:background .3s,color .3s}
-.v p{font:11px/1.4 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:#5c5c5c}
-.v:hover p{color:inherit}
-.c{background:#0b0b0b;color:#fff}
-.c p{color:#a6a6a6}
-.c:hover{background:#2a2a2a}
-.c strong{font:900 clamp(72px,12vw,180px)/.84 "Big Shoulders Display",sans-serif;text-transform:uppercase}
-.k{background:#f2f2f2}
-.k:hover{background:#e4e4e4}
-.k strong{font:700 clamp(56px,8.5vw,128px)/.95 "Inter",sans-serif;letter-spacing:-.045em}
-h1{position:absolute;left:-9999px}
-:focus-visible{outline:2px solid currentColor;outline-offset:-6px}
-@media (max-width:699px){.grid{grid-template-columns:minmax(0,1fr)}.v{min-height:42svh;padding:24px 20px}.top{padding:20px}}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<header class="top"><span><img src="img/logo.png" alt="">Davor Silic</span><span>Portfolio — 2026</span></header>
-<main class="grid">
-  <h1>Davor Silic — Portfolio</h1>
-  <a class="v c" href="creativa/index.html"><p>Versione 01</p><strong>Creativa</strong><p>Entra</p></a>
-  <a class="v k" href="classica/index.html"><p>Versione 02</p><strong>Classica</strong><p>Entra</p></a>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="nav" id="top">
+  <div class="nav__in wrap">
+    <a class="nav__brand" href="index.html"><img src="img/logo.png" alt="" width="16" height="30">Davor Silic</a>
+    <nav class="nav__links" aria-label="Principale">
+      <a class="nav__link" href="progetti.html">Progetti</a>
+      <a class="nav__link" href="about.html">About me</a>
+      <a class="nav__link" href="contatti.html">Contatti</a>
+    </nav>
+    <button class="nav__menu nav__link" type="button" data-menu-open aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+<div class="overlay" id="menu" data-menu aria-hidden="true" role="dialog" aria-label="Menu">
+  <div class="overlay__bar wrap"><span class="lab">Davor Silic</span><button class="lab" type="button" data-menu-close>Chiudi</button></div>
+  <nav class="overlay__links wrap" aria-label="Menu smartphone">
+    <a href="progetti.html"><span class="lab grey">01</span><span class="l">Progetti</span></a>
+    <a href="about.html"><span class="lab grey">02</span><span class="l">About me</span></a>
+    <a href="contatti.html"><span class="lab grey">03</span><span class="l">Contatti</span></a>
+  </nav>
+  <div class="overlay__foot wrap"><a href="mailto:silicdavor2@gmail.com">silicdavor2@gmail.com</a><a class="sm" href="https://www.instagram.com/dsdesign.02/">Instagram — @dsdesign.02</a></div>
+</div>
+
+<main id="contenuto">
+<section class="hero">
+  <h1 class="hero__t anim-rise" style="--d:.05s">In the mind <br>of a Balkan <br>designer.</h1>
+  <div class="hero__b">
+    <p class="hero__intro bl anim-rise" style="--d:.2s">Studente di design. Disegno manifesti, gioco con la tipografia e modello oggetti in 3D, con lo sguardo rivolto all'architettura brutalista dei Balcani.</p>
+    <canvas class="hero__facciata" aria-hidden="true"></canvas>
+  </div>
+</section>
+<section class="section wrap" aria-labelledby="lavori-t">
+  <div class="section__head reveal"><div><p class="lab grey">01 — Progetti selezionati</p><h2 class="l" id="lavori-t">Lavori</h2></div><a class="btn" href="progetti.html">Tutti i progetti</a></div>
+  <div class="cards">
+<a class="card reveal" style="--d:0.0s" href="progetto-01.html">
+  <div class="card__cover is-white"><img src="img/delonghi-render-800.webp" srcset="img/delonghi-render-800.webp 800w, img/delonghi-render-1320.webp 1320w" sizes="(min-width: 1100px) 52vw, (min-width: 700px) 77vw, 160vw" width="1320" height="1626" alt="Render fotorealistico della macchina da caffè De&#x27;Longhi Magnifica S" loading="lazy" decoding="async"></div>
+  <div class="card__info"><span class="lab grey">01</span><h3 class="h3">DeLonghi Magnifica S</h3><span class="sm">Universitario — Digitale 2D</span></div>
+</a>
+<a class="card reveal" style="--d:0.1s" href="progetto-02.html">
+  <div class="card__cover"><img src="img/brainrot-800.webp" srcset="img/brainrot-800.webp 800w, img/brainrot-1280.webp 1280w, img/brainrot-1600.webp 1600w, img/brainrot-2560.webp 2560w" sizes="(min-width: 1100px) 52vw, (min-width: 700px) 77vw, 160vw" width="2560" height="1920" alt="La parola brainrot composta con lettere di font diversi su uno sfondo sfumato" loading="lazy" decoding="async"></div>
+  <div class="card__info"><span class="lab grey">02</span><h3 class="h3">Brainrot</h3><span class="sm">Universitario — Comunicazione</span></div>
+</a>
+<a class="card reveal" style="--d:0.2s" href="progetto-03.html">
+  <div class="card__cover"><img src="img/fuoco-800.webp" srcset="img/fuoco-800.webp 800w, img/fuoco-1151.webp 1151w" sizes="(min-width: 1100px) 52vw, (min-width: 700px) 77vw, 160vw" width="1151" height="1718" alt="Manifesto con fiamme fatte di fogli lucidi trasparenti deformati dal calore" loading="lazy" decoding="async"></div>
+  <div class="card__info"><span class="lab grey">03</span><h3 class="h3">Fuoco Plastico</h3><span class="sm">Universitario — Manifesto</span></div>
+</a>
+<a class="card reveal" style="--d:0.0s" href="progetto-04.html">
+  <div class="card__cover"><img src="img/lc2-800.webp" srcset="img/lc2-800.webp 800w, img/lc2-1280.webp 1280w" sizes="(min-width: 1100px) 52vw, (min-width: 700px) 77vw, 160vw" width="1280" height="960" alt="Render in bianco e nero della poltrona LC2 con telaio in acciaio cromato" loading="lazy" decoding="async"></div>
+  <div class="card__info"><span class="lab grey">04</span><h3 class="h3">Poltrona LC2</h3><span class="sm">Personale — Modellazione 3D</span></div>
+</a>
+<a class="card reveal" style="--d:0.1s" href="progetto-05.html">
+  <div class="card__cover"><img src="img/sedia-800.webp" srcset="img/sedia-800.webp 800w, img/sedia-1280.webp 1280w" sizes="(min-width: 1100px) 52vw, (min-width: 700px) 77vw, 160vw" width="1280" height="1024" alt="Render della sedia Standard di Jean Prouvé con struttura in acciaio e seduta in legno" loading="lazy" decoding="async"></div>
+  <div class="card__info"><span class="lab grey">05</span><h3 class="h3">Sedia Standard</h3><span class="sm">Personale — Modellazione 3D</span></div>
+</a>
+<a class="card reveal" style="--d:0.2s" href="progetto-06.html">
+  <div class="card__cover is-intero is-manifesto"><img src="img/brutalist-800.webp" srcset="img/brutalist-800.webp 800w, img/brutalist-1280.webp 1280w, img/brutalist-1600.webp 1600w, img/brutalist-2400.webp 2400w" sizes="(min-width: 1100px) 52vw, (min-width: 700px) 77vw, 160vw" width="2400" height="3400" alt="Manifesto rosso con una torre brutalista in cemento e la scritta A Brutalist Mind" loading="lazy" decoding="async"></div>
+  <div class="card__info"><span class="lab grey">06</span><h3 class="h3">A Brutalist Mind</h3><span class="sm">Personale — Manifesto A4</span></div>
+</a>
+<a class="card card--larga reveal" style="--d:0.0s" href="progetto-07.html">
+  <div class="card__cover"><img src="img/grafite-sito-800.webp" srcset="img/grafite-sito-800.webp 800w, img/grafite-sito-1600.webp 1600w, img/grafite-sito-2592.webp 2592w" sizes="100vw" width="2592" height="1620" alt="Pagina iniziale del sito Grafite: un paio di occhiali disegnati a matita davanti al titolo" loading="lazy" decoding="async"></div>
+  <div class="card__info"><span class="lab grey">07</span><h3 class="h3">Grafite</h3><span class="sm">Universitario — Web design</span></div>
+</a>
+<a class="card reveal" style="--d:0.0s" href="progetto-08.html">
+  <div class="card__cover is-copertina"><img src="img/morphe-01-800.webp" srcset="img/morphe-01-800.webp 800w, img/morphe-01-1280.webp 1280w, img/morphe-01-2031.webp 2031w" sizes="(min-width: 1100px) 32vw, (min-width: 700px) 50vw, 100vw" width="2031" height="2882" alt="Copertina MORPHĒ numero 01, fondo grigio, con una superficie che sembra bruciata" loading="lazy" decoding="async"></div>
+  <div class="card__info"><span class="lab grey">08</span><h3 class="h3">MORPHĒ</h3><span class="sm">Universitario — Cover magazine</span></div>
+</a>
+<a class="card card--doppia reveal" style="--d:0.1s" href="progetto-09.html">
+  <div class="card__cover"><img src="img/motion-fire-800.webp" srcset="img/motion-fire-800.webp 800w, img/motion-fire-1072.webp 1072w" sizes="(min-width: 1100px) 65vw, (min-width: 700px) 50vw, 100vw" width="1072" height="1340" alt="Groviglio di strisce rosse, arancio e gialle su fondo blu, come una fiamma" loading="lazy" decoding="async"></div>
+  <div class="card__info"><span class="lab grey">09</span><h3 class="h3">Motion Fire</h3><span class="sm">Universitario — Motion design</span></div>
+</a>
+  </div>
+</section>
+<section class="teaser wrap" aria-labelledby="teaser-t">
+  <img class="teaser__photo reveal" src="img/davor-800.webp" srcset="img/davor-800.webp 800w, img/davor-1280.webp 1280w, img/davor-1600.webp 1600w, img/davor-2137.webp 2137w" sizes="(min-width: 700px) 37vw, 100vw" width="2137" height="4026" alt="Ritratto di Davor Silic" loading="lazy" decoding="async">
+  <div class="teaser__text reveal">
+    <p class="lab grey">02 — About me</p>
+    <h2 class="h2" id="teaser-t">Ogni progetto è un'occasione per scoprire qualcosa di nuovo.</h2>
+    <p>Sono curioso, attratto dalla semplicità e dall'equilibrio delle forme. Le mie origini balcaniche alimentano il mio interesse per l'architettura brutalista, le geometrie essenziali e la materia.</p>
+    <a class="btn" href="about.html">Più su di me</a>
+  </div>
+</section>
 </main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <p class="l">Parliamo.</p>
+      <div class="footer__contact"><a class="footer__mail" href="mailto:silicdavor2@gmail.com">silicdavor2@gmail.com</a><a class="sm" href="https://www.instagram.com/dsdesign.02/">Instagram — @dsdesign.02</a></div>
+    </div>
+    <div class="footer__cols lab">
+      <div><p class="sm">Social</p><a href="https://www.instagram.com/dsdesign.02/">Instagram</a><a href="mailto:silicdavor2@gmail.com">Email</a></div>
+      <div><p class="sm">Info</p><a href="about.html">About me</a><a href="#top">Torna su</a></div>
+    </div>
+    <div class="footer__bottom sm"><span>© 2026 Davor Silic</span><span>In the mind of a Balkan designer</span></div>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
 </body>
 </html>
